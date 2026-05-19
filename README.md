@@ -11,7 +11,7 @@
 Results-driven Python Developer with 1.5 years of experience in data science and engineering within the automotive industry. I bring a strong foundation in Computer Science, backed by a B.Tech degree and currently deepening my expertise through a Master’s in Data Science in Germany. My technical toolkit includes Python, SQL, Flask, GCP, and machine learning, and I'm particularly passionate about automation, innovation, and building scalable, data-driven solutions.
 
 In my previous role, I was involved in developing efficient Python-based applications and collaborating on data-centric projects that supported real-time performance and long-term business insights. I thrive on solving complex problems, optimizing workflows, and leveraging data to drive smarter decisions. As I continue my journey in the field of data science, I'm eager to apply my skills to impactful projects and contribute to teams that value technology and continuous improvement.
----
+
 
 ---
 
