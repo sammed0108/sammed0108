@@ -18,34 +18,57 @@ In my previous role, I was involved in developing efficient Python-based applica
 ## Technical Skills
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapilogo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
+  <!-- Python -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
   <img width="12" />
 
+  <!-- SQL -->
+  <img src="https://img.icons8.com/color/48/sql.png" height="30" alt="sql logo" />
+  <img width="12" />
+
+  <!-- Google Cloud Platform (GCP) -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="gcp logo" />
+  <img width="12" />
+
+  <!-- GitHub -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo" />
+  <img width="12" />
+
+  <!-- REST API -->
+  <img src="https://img.icons8.com/color/48/api-settings.png" height="30" alt="restapi logo" />
+  <img width="12" />
+
+  <!-- C -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />
+  <img width="12" />
+
+  <!-- C++ -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
+  <img width="12" />
+
+  <!-- JIRA -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="30" alt="jira logo" />
+  <img width="12" />
+
+  <!-- Confluence -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original.svg" height="30" alt="confluence logo" />
+  <img width="12" />
+
+  <!-- All MS Apps (Microsoft Office Suite) -->
+  <img src="https://img.icons8.com/color/48/microsoft-office-2019.png" height="30" alt="ms apps logo" />
+  <img width="12" />
+
+  <!-- Machine Learning -->
+  <img src="https://img.icons8.com/fluency/48/machine-learning.png" height="30" alt="machine learning logo" />
+  <img width="12" />
+
+  <!-- Deep Learning -->
+  <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" height="30" alt="deep learning logo" />
+  <img width="12" />
+
+  <!-- Mathematics -->
+  <img src="https://img.icons8.com/color/48/math.png" height="30" alt="mathematics logo" />
+  <img width="12" />
 </div>
 
 
@@ -65,6 +88,9 @@ In my previous role, I was involved in developing efficient Python-based applica
 ## Interests
 
 - Gen AI technologies(LLM, RAG, Agents)
+- Python Development
+- Data Engineering
+- Data Scientist
 - Data driven Systems
 - User centered Software Design
 - Digital Health & Medical Informatics
