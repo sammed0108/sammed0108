@@ -58,9 +58,8 @@ In my previous role, I was involved in developing efficient Python-based applica
   <img src="https://img.icons8.com/color/48/microsoft-office-2019.png" height="30" alt="ms apps logo" />
   <img width="12" />
 
-  <!-- Machine Learning -->
-  <img src="https://img.icons8.com/fluency/48/machine-learning.png" height="30" alt="machine learning logo" />
-  <img width="12" />
+<!-- Machine Learning -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="30" alt="machine learning logo" />
 
   <!-- Deep Learning -->
   <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" height="30" alt="deep learning logo" />
